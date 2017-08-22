@@ -1,1 +1,1 @@
-Welcome to the MagicBus wiki!
+#Welcome to the MagicBus wiki!
