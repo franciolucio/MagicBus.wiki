@@ -3,7 +3,7 @@
 ***
 ## Diagrama
 
-<IMG SRC="/Docs/MagicBus - Casos de Uso" WIDTH=128 HEIGHT=125>
+<IMG SRC="https://github.com/franciolucio/MagicBus/blob/master/Docs/MagicBus%20-%20Casos%20de%20Uso.png" WIDTH=128 HEIGHT=125>
 
 ***
 ## Detalle
