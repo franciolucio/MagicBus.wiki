@@ -9,11 +9,11 @@
 
 ***
 ## Motivación 
-Buscando ideas para un proyecto, el cual desarrollar como TIP, nos encontramos con el tío de uno de los integrantes del grupo. Él cuenta con una flota de micros escolares para transportar personas con capacidades diferentes desde los 5 hasta los 60 años. Conociendo su metodología de trabajo y la ausencia de alguna herramienta tecnológica, tomamos la decisión de desarrollar una aplicación mobile que le permita simplificar su trabajo.
+Buscando ideas para un proyecto, el cual desarrollar como TIP, nos encontramos con el tío de uno de los integrantes del grupo. Él cuenta con una flota de micros escolares para transportar personas con capacidades diferentes desde los 5 hasta los 60 años. Conociendo su metodología de trabajo y la ausencia de alguna herramienta tecnológica, tomamos la decisión de desarrollar una Aplicación Web que le permita simplificar su trabajo.
 
 ***
 ## Objetivo
-MagicBus es una aplicación mobile tanto para el dueño de la empresa, como para los conductores y padres cuyos hijos viajen en los micros. Tiene como objetivos:
+MagicBus es una Aplicación Web tanto para el dueño de la empresa, como para los conductores y padres cuyos hijos viajen en los micros. Tiene como objetivos:
 
 ### Para la empresa:
 Lograr administrar de una manera más simple y efectiva los pasajeros diarios que tiene cada micro, sacar estadísticas al respecto, calcular los kilómetros recorridos por los micros en los traslados y generar la facturación correspondiente. 
@@ -31,7 +31,7 @@ La aplicación está pensada para ser utilizada en la empresa del tío de uno de
 ***
 ## Tecnologías
 + **Tecnología de Persistencia:** Hibernate
-+ **Tecnología UI Mobile:** Android Studio
++ **Tecnología Frontend:** Javascript y AngularJS
 + **Dominio:** Java
 + **Motores de Bases de Datos:** MySQL
 + **Versionadores de código:** Github
