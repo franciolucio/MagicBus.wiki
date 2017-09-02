@@ -30,7 +30,7 @@ La aplicación está pensada para ser utilizada en la empresa del tío de uno de
 
 ***
 ## Tecnologías
-+ **Tecnología de Persistencia:** Hibernate
++ **Tecnología de Persistencia:** Hibernate y Spring
 + **Tecnología Frontend:** Javascript y AngularJS
 + **Dominio:** Java
 + **Motores de Bases de Datos:** MySQL
