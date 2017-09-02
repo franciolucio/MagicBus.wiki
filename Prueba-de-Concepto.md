@@ -5,7 +5,7 @@ La prueba de concepto consiste en crear clientes mediante el ingreso web (sin lo
 ***
 ## Arquitectura
 
-<IMG SRC="https://foundation.djhardwell.com/assets/img/magicbuslogo.png" WIDTH=128 HEIGHT=125>
+<IMG SRC="https://github.com/franciolucio/MagicBus/tree/master/Docs/MVC.png">
 
 1) El Usuario mediante la View selecciona el link que le permite ver las ubicaciones de los clientes en un mapa de Google. 
 2) El Controlador interactúa con el Modelo mediante una Request-hhtp-get pidiéndole los clientes registrados.
