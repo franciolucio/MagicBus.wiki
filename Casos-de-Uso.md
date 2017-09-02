@@ -5,7 +5,7 @@
 ***
 ## Detalle
 
-# Usuario Administrador
+### Usuario Administrador
 +
 +
 +
@@ -14,7 +14,7 @@
 +
 +
 
-# Padre
+### Padre
 +
 +
 +
@@ -23,6 +23,6 @@
 +
 +
 
-# Conductor
+### Conductor
 +
 +
