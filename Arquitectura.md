@@ -20,3 +20,5 @@ Utilizamos el patrón de arquitectura de software MVC (Modelo-Vista-Controlador)
 4) El Modelo le envía la información solicitada al Controlador.
 5) El Controlador procesa la información recibida y se la envía a la Vista.
 6) La información solicitada es entregada al Usuario mediante la Vista.
+
+![](https://github.com/franciolucio/MagicBus/blob/master/Docs/Request.png)
