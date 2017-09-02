@@ -16,4 +16,4 @@ La prueba de concepto consiste en crear clientes mediante el ingreso web (sin lo
 
 ### Vista
 
-![](https://github.com/franciolucio/MagicBus/blob/master/Docs/Prueba de Concepto.png)
+![](https://github.com/franciolucio/MagicBus/blob/master/Docs/Prueba%20de%20Concepto.png)
