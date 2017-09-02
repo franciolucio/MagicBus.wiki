@@ -12,6 +12,7 @@ En el Frontend consumimos los servicios REST y los manipulamos mediante AngularJ
 
 Utilizamos el patrón de arquitectura de software MVC (Modelo-Vista-Controlador).
 
+![](https://github.com/franciolucio/MagicBus/blob/master/Docs/MVC.png)
 
 1) El Usuario mediante la Vista realiza una solicitud a la Aplicación. 
 2) El Controlador interactúa con el Modelo mediante una Request-hhtp-put/get.
