@@ -16,13 +16,13 @@ Utilizamos el patrón de arquitectura de software MVC (Modelo-Vista-Controlador)
 
 ### CLIENTE
 1) El Usuario mediante la Vista realiza una solicitud a la Aplicación. 
-- CLIENTE -> SERVIDOR
+### CLIENTE -> SERVIDOR
 2) El Controlador (Cliente) interactúa con el Modelo (Servidor) mediante una Request-hhtp-put/get.
-- SERVIDOR
+### SERVIDOR
 3) El Modelo interactúa con la Base de Datos, realizando Querys y recibiendo la información solicitada.
-- SERVIDOR -> CLIENTE
+### SERVIDOR -> CLIENTE
 4) El Modelo (Servidor) le envía la información solicitada al Controlador (Cliente).
-- CLIENTE
+### CLIENTE
 5) El Controlador procesa la información recibida y se la envía a la Vista.
 6) La información solicitada es entregada al Usuario mediante la Vista.
 
