@@ -1,0 +1,24 @@
+# Caso de Uso
+
+### COMO PADRE QUIERO PODER CARGAR LOS DATOS DE MIS HIJOS
+
+***
+# Diagrama del caso de uso
+
+<IMG SRC="https://github.com/franciolucio/MagicBus/blob/master/Docs/CasoDeUsoEntrega2.png" WIDTH=800 HEIGHT=800>
+
+- El Usuario ingresa a la aplicación y en ella selecciona del menú la opción para cargar los datos de un nuevo hijo.
+- La aplicación lo redirige a una pantalla para llenar los campos con los datos del hijo.
+
+<IMG SRC="https://github.com/franciolucio/MagicBus/blob/master/Docs/View1Entrega2.png" WIDTH=800 HEIGHT=800>
+
+- La aplicación validara los campos ingresados.
+- Si son correctos el usuario podrá hacer click en el botón ACEPTAR.
+- Con un mensaje coloreado en verde se lo notificara al usuario que los datos fueron cargados correctamente.
+
+<IMG SRC="https://github.com/franciolucio/MagicBus/blob/master/Docs/View2Entrega2.png" WIDTH=800 HEIGHT=800>
+
+***
+# Diagrama de la Arquitectura
+
+<IMG SRC="https://github.com/franciolucio/MagicBus/blob/master/Docs/DiagramaGeneralEntrega2.png" WIDTH=800 HEIGHT=800>
