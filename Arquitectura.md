@@ -14,10 +14,15 @@ Utilizamos el patrón de arquitectura de software MVC (Modelo-Vista-Controlador)
 
 ![](https://github.com/franciolucio/MagicBus/blob/master/Docs/MVC.png)
 
+- CLIENTE
 1) El Usuario mediante la Vista realiza una solicitud a la Aplicación. 
-2) El Controlador interactúa con el Modelo mediante una Request-hhtp-put/get.
+- CLIENTE -> SERVIDOR
+2) El Controlador (Cliente) interactúa con el Modelo (Servidor) mediante una Request-hhtp-put/get.
+- SERVIDOR
 3) El Modelo interactúa con la Base de Datos, realizando Querys y recibiendo la información solicitada.
-4) El Modelo le envía la información solicitada al Controlador.
+- SERVIDOR -> CLIENTE
+4) El Modelo (Servidor) le envía la información solicitada al Controlador (Cliente).
+- CLIENTE
 5) El Controlador procesa la información recibida y se la envía a la Vista.
 6) La información solicitada es entregada al Usuario mediante la Vista.
 
