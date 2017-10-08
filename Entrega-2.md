@@ -1,4 +1,26 @@
-# Caso de Uso
+# Diagrama General Previo
+
+<IMG SRC="https://github.com/franciolucio/MagicBus/blob/master/Docs/DiagramaPostEntrega1.png">
+
+***
+# Diagrama de la Entrega 1
+
+<IMG SRC="https://github.com/franciolucio/MagicBus/blob/master/Docs/?????.png">
+
+***
+# Diagrama General Final
+
+<IMG SRC="https://github.com/franciolucio/MagicBus/blob/master/Docs/?????.png">
+
+***
+# Casos de Uso de la Entrega 
+
++
++
++
+
+***
+# Ejemplo de un Caso de Uso
 
 ### COMO PADRE QUIERO PODER CARGAR LOS DATOS DE MIS HIJOS
 
