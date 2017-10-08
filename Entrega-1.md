@@ -1,4 +1,26 @@
-# Caso de Uso
+# Diagrama General Previo
+
+<IMG SRC="https://github.com/franciolucio/MagicBus/blob/master/Docs/DiagramaPruebaDeConcepto.png">
+
+***
+# Diagrama de la Entrega 1
+
+<IMG SRC="https://github.com/franciolucio/MagicBus/blob/master/Docs/DiagramaEntrega1.png">
+
+***
+# Diagrama General Final
+
+<IMG SRC="https://github.com/franciolucio/MagicBus/blob/master/Docs/DiagramaPostEntrega1.png">
+
+***
+# Casos de Uso de la Entrega 
+
++
++
++
+
+***
+# Ejemplo de un Caso de Uso
 
 ### COMO USUARIO ADMINISTRADOR QUIERO PODER VER TODOS LOS CONDUCTORES REGISTRADOS
 
