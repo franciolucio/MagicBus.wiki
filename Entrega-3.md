@@ -30,9 +30,9 @@
 ***
 # Mejora en la estética de las Views
 
-## Previa
-<IMG SRC="https://github.com/franciolucio/MagicBus/blob/master/Docs/?????.png">
+## View Previa
+<IMG SRC="https://github.com/franciolucio/MagicBus/blob/master/Docs/View2Entrega2.png">
 
-## Actual
+## View Actual
 
 <IMG SRC="https://github.com/franciolucio/MagicBus/blob/master/Docs/?????.png">
