@@ -5,12 +5,12 @@
 ***
 # Diagrama de la Entrega 2
 
-<IMG SRC="https://github.com/franciolucio/MagicBus/blob/master/Docs/?????.png">
+<IMG SRC="https://github.com/franciolucio/MagicBus/blob/master/Docs/DiagramaEntrega2.png">
 
 ***
 # Diagrama General Final
 
-<IMG SRC="https://github.com/franciolucio/MagicBus/blob/master/Docs/?????.png">
+<IMG SRC="https://github.com/franciolucio/MagicBus/blob/master/Docs/DiagramaPostEntrega2.png">
 
 ***
 # Casos de Uso de la Entrega 
