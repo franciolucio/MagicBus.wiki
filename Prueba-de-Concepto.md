@@ -14,6 +14,17 @@ La prueba de concepto consiste en crear clientes mediante el ingreso web (sin lo
 5) El Controller procesa la información recibida, interactúa con la API de Google Maps, genera el mapa con las ubicaciones de los clientes y le envía la información a la vista.
 6) Mediante la Vista se le muestra al usuario un mapa con las imágenes de todos los clientes ubicados en sus correspondientes domicilios con el detalle de los mismos a la derecha del mapa.
 
+***
+# Caso de Uso
+
+COMO USUARIO ADMINISTRADOR QUIERO PODER VER LA UBICACIÓN EN UN MAPA DE LAS CASAS DE LOS PASAJEROS
+
+***
+# Diagrama de la Prueba de Concepto
+
+<IMG SRC="https://github.com/franciolucio/MagicBus/blob/master/Docs/DiagramaPruebaDeConcepto.png">
+
+***
 ### Vista
 
 ![](https://github.com/franciolucio/MagicBus/blob/master/Docs/Prueba%20de%20Concepto.png)
