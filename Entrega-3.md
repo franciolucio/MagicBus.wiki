@@ -35,4 +35,4 @@
 
 ## View Actual
 
-<IMG SRC="https://github.com/franciolucio/MagicBus/blob/master/Docs/?????.png">
+<IMG SRC="https://github.com/franciolucio/MagicBus/blob/master/Docs/ViewEntrega3.png">
