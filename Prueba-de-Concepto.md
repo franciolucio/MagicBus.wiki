@@ -1,9 +1,9 @@
-## Descripción
+# Descripción
 
 La prueba de concepto consiste en crear clientes mediante el ingreso web (sin login), esto debe cargar la base de datos y permitir visualizar los clientes en un mapa (API google maps).
 
 ***
-## Arquitectura
+# Arquitectura
 
 ![](https://github.com/franciolucio/MagicBus/blob/master/Docs/MVC.png)
 
@@ -25,6 +25,6 @@ COMO USUARIO ADMINISTRADOR QUIERO PODER VER LA UBICACIÓN EN UN MAPA DE LAS CASA
 <IMG SRC="https://github.com/franciolucio/MagicBus/blob/master/Docs/DiagramaPruebaDeConcepto.png">
 
 ***
-### Vista
+# Vista
 
 ![](https://github.com/franciolucio/MagicBus/blob/master/Docs/Prueba%20de%20Concepto.png)
