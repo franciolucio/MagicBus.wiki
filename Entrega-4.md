@@ -3,7 +3,7 @@
 <IMG SRC="https://github.com/franciolucio/MagicBus/blob/master/Docs/DiagramaPostEntrega3.png">
 
 ***
-# Diagrama de la Entrega 3
+# Diagrama de la Entrega 4
 
 <IMG SRC="https://github.com/franciolucio/MagicBus/blob/master/Docs/DiagramaEntrega4.png">
 
