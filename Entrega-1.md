@@ -16,7 +16,12 @@
 # Casos de Uso de la Entrega 
 
 + COMO USUARIO ADMINISTRADOR QUIERO PODER GENERAR LOS USUARIOS PARA LOS CONDUCTORES CARGANDO SUS DATOS CORRESPONDIENTES
+<br>
+El usuario administrador al seleccionar del menú la opción nuevo conductor, se le abrirá un formulario en donde deberá colocar los datos correspondientes. Una vez terminado clickeara en el botón guardar y el sistema se encargara de guardarlo en el sistema.
+
 + COMO USUARIO ADMINISTRADOR QUIERO PODER VER TODOS LOS CONDUCTORES REGISTRADOS
+<br>
+El usuario administrador al seleccionar del menú la opción conductores registrados, la aplicación abrirá una pantalla en donde se visualizara todos los conductores registrados junto con sus datos.
 
 ***
 # Ejemplo de un Caso de Uso
