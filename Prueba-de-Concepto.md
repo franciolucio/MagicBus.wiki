@@ -17,7 +17,8 @@ La prueba de concepto consiste en crear clientes mediante el ingreso web (sin lo
 ***
 # Caso de Uso
 
-+COMO USUARIO ADMINISTRADOR QUIERO PODER VER LA UBICACIÓN EN UN MAPA DE LAS CASAS DE LOS PASAJEROS
++ COMO USUARIO ADMINISTRADOR QUIERO PODER VER LA UBICACIÓN EN UN MAPA DE LAS CASAS DE LOS PASAJEROS
+<br>
 Al ingresar se visualizara un listado de usuarios denostando nombre, apellido y dirección; junto con un mapa con los markers en las ubicaciones correspondientes a las direcciones de los usuarios.
 
 ***
