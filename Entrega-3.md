@@ -21,7 +21,7 @@
 
 + COMO PADRE QUIERO PODER ELIMINAR UN VIAJE PENDIENTE: El padre podrá sacar a un hijo el cual tiene asignado un viaje a realizar, dicha acción sera anula en el momento en que el niño este justo en un viaje al momento en que se desea eliminar.   
 
-+ COMO USUARIO ADMINISTRADOR QUIERO PODER ELIMINAR A UN PADRE El administrador entra al listado de padres registrados en el sistema y podrá eliminar a cualquiera. Una vez elimina al padre se le eliminar todos sus hijos para que no pertenezcan mas al sistema, salvo aquellos que están en transcurso de viaje.
++ COMO USUARIO ADMINISTRADOR QUIERO PODER ELIMINAR A UN PADRE: El administrador entra al listado de padres registrados en el sistema y podrá eliminar a cualquiera. Una vez elimina al padre se le eliminar todos sus hijos para que no pertenezcan mas al sistema, salvo aquellos que están en transcurso de viaje.
 
 + COMO CONDUCTOR QUIERO PODER MARCAR QUE CHICOS SUBIERON EFECTIVAMENTE AL MICRO EN UNA PLANILLA: El conductor cuenta con una planilla en donde contienen el listado de sus pasajeros, el recorrido del viajes y un chat en donde podrá intercambiar mensajes con un padre y avisar puntos específicos del viajes, como por ejemplo que se ha iniciado el recorrido. Cada vez que retira a un chico del listado podrá tilda como que asistió al recorrido.
 
